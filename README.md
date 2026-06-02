@@ -1,6 +1,4 @@
-# An Overview of Prototype Formulations for Interpretable Deep Learning
-
-This is the official code repository for the ICML 2025 submission **"An Overview of Prototype Formulations for Interpretable Deep Learning"**.
+# HyperPG and An Overview of Prototype Formulations for Interpretable Deep Learning
 
 ---
 
